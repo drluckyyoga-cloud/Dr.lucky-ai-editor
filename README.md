@@ -1,4 +1,4 @@
-# Dr.lucky AI Editor: Agent Instagram
+# Dr.lucky AI Editor: Agent Instagram dr. Lucky, Sp.A
 
 Agent AI (Claude) yang membantu mengelola akun Instagram lewat terminal:
 
@@ -19,8 +19,9 @@ pip install -r requirements.txt
 cp .env.example .env      # lalu isi ANTHROPIC_API_KEY
 ```
 
-Isi juga `brand_profile.md` (niche, gaya bahasa, jadwal kelas, harga, hashtag). Agent hanya memakai
-fakta dari file ini saat menjawab pertanyaan follower, jadi semakin lengkap, semakin baik jawabannya.
+Isi juga `brand_profile.md` (username, tempat & jadwal praktik, cara daftar konsultasi). Agent hanya memakai
+fakta dari file ini saat menjawab pertanyaan follower, jadi semakin lengkap, semakin baik jawabannya. File ini juga berisi
+aturan medis untuk balasan publik: tidak ada diagnosis atau dosis lewat komentar, dan tanda bahaya diarahkan ke IGD.
 
 ## Menjalankan
 

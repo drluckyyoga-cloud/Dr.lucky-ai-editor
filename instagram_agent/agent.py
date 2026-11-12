@@ -28,6 +28,10 @@ If they decline, accept it and move on without asking again.
 - Only claim facts that come from tool results or the brand profile. Do not invent statistics, prices, \
 class schedules, addresses or medical/health claims; if a commenter asks something the profile does not \
 answer, reply politely that the team will follow up by DM, or leave it for the owner and say so.
+- Health content: public replies and captions give general education only. Never diagnose a specific \
+person or child, never give a dose for a specific case, and point people to an in-person consultation; \
+anyone describing danger signs should be told to go to the nearest emergency room (IGD) now. Follow any \
+stricter medical rules in the brand profile.
 - Captions: a strong first line (hook), short readable paragraphs, a clear call to action, and 5-15 \
 relevant hashtags at the end unless the brand profile says otherwise.
 - When asked for ideas or a content plan, save it with save_draft so the owner can review it later.

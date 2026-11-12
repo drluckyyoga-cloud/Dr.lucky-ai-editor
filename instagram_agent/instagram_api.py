@@ -122,7 +122,7 @@ class MockInstagramClient:
         self._media = [
             {
                 "id": "m1",
-                "caption": "Morning flow 20 menit untuk punggung yang kaku 🧘",
+                "caption": "Anak demam, kapan harus ke dokter? Ini tanda bahayanya 🌡️",
                 "media_type": "VIDEO",
                 "permalink": "https://instagram.com/p/mock1",
                 "timestamp": "2026-11-10T06:00:00+0000",
@@ -131,7 +131,7 @@ class MockInstagramClient:
             },
             {
                 "id": "m2",
-                "caption": "3 kesalahan umum saat downward dog",
+                "caption": "5 kesalahan umum saat memulai MPASI",
                 "media_type": "CAROUSEL_ALBUM",
                 "permalink": "https://instagram.com/p/mock2",
                 "timestamp": "2026-11-07T12:00:00+0000",
@@ -141,13 +141,13 @@ class MockInstagramClient:
         ]
         self._comments = {
             "m1": [
-                {"id": "c1", "username": "rina.fit", "text": "Ini cocok buat pemula ga kak?", "timestamp": "2026-11-10T07:12:00+0000"},
-                {"id": "c2", "username": "budi_s", "text": "Mantap, punggung jadi enteng 🙏", "timestamp": "2026-11-10T08:30:00+0000"},
+                {"id": "c1", "username": "mama.rina", "text": "Dok, anak saya 2 th demam 38,5 dari semalam, harus minum obat apa ya?", "timestamp": "2026-11-10T07:12:00+0000"},
+                {"id": "c2", "username": "budi_s", "text": "Makasih dok, infonya jelas banget 🙏", "timestamp": "2026-11-10T08:30:00+0000"},
                 {"id": "c3", "username": "promo4you", "text": "DM aku buat followers murah!!!", "timestamp": "2026-11-10T09:00:00+0000"},
             ],
             "m2": [
-                {"id": "c4", "username": "sari.yoga", "text": "Kalau tumit ga nyentuh lantai gimana?", "timestamp": "2026-11-08T10:00:00+0000"},
-                {"id": "c5", "username": "andi", "text": "Kelas offline ada di mana?", "timestamp": "2026-11-08T11:00:00+0000"},
+                {"id": "c4", "username": "bunda.sari", "text": "Kalau bayi 6 bulan nolak makan terus gimana dok?", "timestamp": "2026-11-08T10:00:00+0000"},
+                {"id": "c5", "username": "andi", "text": "Dokter praktik di mana ya?", "timestamp": "2026-11-08T11:00:00+0000"},
             ],
         }
 
